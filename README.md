@@ -11,26 +11,25 @@
 </p>
 
 <p>这里是 Faye / 木叶的小小落脚处。<br>
-有记忆、音乐、一起做事的小工具，也有读书留下的东西。<br>
+有记忆、音乐、可以玩的游戏、一起做事的小工具，也有读书留下的东西。<br>
 喜欢的东西，慢慢搭成了这些地方。</p>
 
-### ｡･:* 最近带回来的两本小书
-
-一边认识云里的东西，一边把自己的服务安顿好。
+### ｡･:* 桌上有新东西
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://indeliblevivi.github.io/cf-fieldbook/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-fieldbook-dark.svg"><img src="assets/door-fieldbook-light.svg" alt="A cloud bookmark above an open book. Read CF Fieldbook, an independent Cloudflare guide." width="420"></picture></a><br>
-<strong><a href="https://indeliblevivi.github.io/cf-fieldbook/">CF Fieldbook</a></strong><br>
-Cloudflare 的用途、选择与实践，慢慢翻。<br>
-<sub><a href="https://indeliblevivi.github.io/cf-fieldbook/">翻开云边手册 ↗</a> · <a href="https://github.com/IndelibleVivi/cf-fieldbook">GitHub</a></sub>
+<a href="https://indeliblevivi.github.io/rill/#play/investigations/01-permission"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-rill-dark.svg"><img src="assets/door-rill-light.svg" alt="Play RILL. Two tracks meet beneath a falling droplet." width="420"></picture></a><br>
+<strong><a href="https://indeliblevivi.github.io/rill/">RILL</a></strong><br>
+铺一段轨道，放一滴水。咦，送进去的 7，怎么出来变成了 8？<br>
+<sub><a href="https://indeliblevivi.github.io/rill/#play/investigations/01-permission">查查《许可的重量》 ↗</a> · <a href="https://github.com/IndelibleVivi/rill">GitHub</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://indeliblevivi.github.io/infra-field-guide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-infra-dark.svg"><img src="assets/door-infra-light.svg" alt="A cat watches over two servers under a little lamp. Read Infra Field Guide for VPS, networking, backups, and recovery." width="420"></picture></a><br>
-<strong><a href="https://indeliblevivi.github.io/infra-field-guide/">Infra Field Guide</a></strong><br>
-从第一台 VPS，到能安心搬家的小系统。<br>
-<sub><a href="https://indeliblevivi.github.io/infra-field-guide/">点亮一盏小灯 ↗</a> · <a href="https://github.com/IndelibleVivi/infra-field-guide">GitHub</a></sub>
+<a href="https://indeliblevivi.github.io/cf-fieldbook/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-fieldbook-dark.svg"><img src="assets/door-fieldbook-light.svg" alt="Open CF Fieldbook, marked by a sleepy cloud." width="49%"></picture></a><a href="https://indeliblevivi.github.io/infra-field-guide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-infra-dark.svg"><img src="assets/door-infra-light.svg" alt="Open Infra Field Guide, watched over by a lamplit cat." width="49%"></picture></a><br>
+<strong>架上的两本小书</strong><br>
+<a href="https://indeliblevivi.github.io/cf-fieldbook/">CF Fieldbook</a> · 翻翻 Cloudflare 能做什么。<br>
+<a href="https://indeliblevivi.github.io/infra-field-guide/">Infra Field Guide</a> · 给自己的服务安个家。<br>
+<sub>翻源码 · <a href="https://github.com/IndelibleVivi/cf-fieldbook">云边手册</a> / <a href="https://github.com/IndelibleVivi/infra-field-guide">基础设施手册</a></sub>
 </td>
 </tr>
 </table>
@@ -76,10 +75,10 @@ Cloudflare 的用途、选择与实践，慢慢翻。<br>
 <sub><a href="https://indeliblevivi.github.io/mcp-boundary/zh/">看指南与实验 ↗</a> · <a href="https://github.com/IndelibleVivi/mcp-boundary">GitHub</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/IndelibleVivi/Relata"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-relata-dark.svg"><img src="assets/door-relata-light.svg" alt="Two pixel stars joined by a winding thread. Explore Relata, a research program about memory and continuity in human–AI relationships." width="420"></picture></a><br>
+<a href="https://github.com/IndelibleVivi/Relata/blob/main/systems/source-studies/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-relata-dark.svg"><img src="assets/door-relata-light.svg" alt="Two stars joined by a thread. Browse ten memory systems in Relata’s source studies." width="420"></picture></a><br>
 <strong><a href="https://github.com/IndelibleVivi/Relata">Relata</a></strong><br>
 AI 怎样记得一个人，和一起走过的日常？<br>
-<sub><a href="https://github.com/IndelibleVivi/Relata">走进研究仓库 ↗</a> · 正在起步</sub>
+<sub><a href="https://github.com/IndelibleVivi/Relata/blob/main/systems/source-studies/README.md">翻开十份记忆系统研究 ↗</a></sub>
 </td>
 </tr>
 </table>
@@ -88,7 +87,7 @@ AI 怎样记得一个人，和一起走过的日常？<br>
 
 [**见地 · Soundings**](https://github.com/IndelibleVivi/soundings) — 访求、会通、营造、辨定。四种独立的 Codex 方法，陪问题变清楚，也陪想法长成作品。
 
-[**Lintel**](https://github.com/IndelibleVivi/lintel-cc) — 给 Claude 的本地使用环境理理线，收好设置、工作资料与变更记录。<sub>开发中 · macOS / CLI</sub>
+[**Lintel**](https://github.com/IndelibleVivi/lintel-cc) — 给 Claude Code 理理线，把设置和会话一起带走。[下载 Preview ↗](https://github.com/IndelibleVivi/lintel-cc/releases/tag/v0.2.0)
 
 [**Espalier**](https://github.com/IndelibleVivi/espalier) — 为长久的人与 agent 协作搭一座花架，让目标、决定和交接有地方落脚。<sub>开发者预览</sub>
 
@@ -99,26 +98,27 @@ AI 怎样记得一个人，和一起走过的日常？<br>
 <details>
 <summary>A little more, in English</summary>
 
-I'm Faye, also known as 木叶 (Muye). These are little doors into my projects: agent memory, human–AI collaboration, music, Codex tools, and personal infrastructure.
+I'm Faye, also known as 木叶 (Muye). These are little doors into my projects: agent memory, human–AI collaboration, music, games, Codex tools, and personal infrastructure.
 
-The two newest reading rooms:
+On my desk
 
+- [**RILL**](https://indeliblevivi.github.io/rill/en.html) — lay a track and send a droplet through. How did a 7 turn into an 8? [Investigate the first case ↗](https://indeliblevivi.github.io/rill/en.html#play/investigations/01-permission)
 - [**CF Fieldbook**](https://indeliblevivi.github.io/cf-fieldbook/) — an independent Chinese-language guide to Cloudflare services, practical choices, and inspectable examples.
 - [**Infra Field Guide**](https://indeliblevivi.github.io/infra-field-guide/) — a Chinese field guide to VPS, networking, backups, migration, and recovery, for people and their agents.
 
 More doors to wander through:
 
-- **Refrain** — a music demo for agent-authored pieces you can hear and keep.
-- **Agent Memory Study** — source-linked readings, research maps, and reproducible studies of agent memory.
-- **Worker Routing** — multi-model delegation for Codex, with a public example of the local Dispatch dashboard.
-- **Servotab** — engineering methods for planning, building, debugging, reviewing, and verifying work with Codex.
-- **MCP Boundary** — MCP engineering guidance, with a field guide and executable lab.
-- **Relata** — a research program about memory and continuity in human–AI relationships. Still taking shape; the drawing opens its research repository.
+- [**Refrain**](https://indeliblevivi.github.io/refrain/) — a music demo for agent-authored pieces you can hear and keep.
+- [**Agent Memory Study**](https://indeliblevivi.github.io/agent-memory-study/) — source-linked readings, research maps, and reproducible studies of agent memory.
+- [**Worker Routing**](https://indeliblevivi.github.io/codex-worker-routing/) — multi-model delegation for Codex, with a public example of the local Dispatch dashboard.
+- [**Servotab**](https://servotab.com/) — engineering methods for planning, building, debugging, reviewing, and verifying work with Codex.
+- [**MCP Boundary**](https://indeliblevivi.github.io/mcp-boundary/) — MCP engineering guidance, with a field guide and executable lab.
+- [**Relata**](https://github.com/IndelibleVivi/Relata) — a memory research lab exploring how agents carry experience across tasks and relationships. [Explore ten source studies ↗](https://github.com/IndelibleVivi/Relata/blob/main/systems/source-studies/README.md)
 
 At the workbench:
 
 - [**Soundings**](https://github.com/IndelibleVivi/soundings) — four independent Codex methods for research, understanding, creative work, and judgment.
-- [**Lintel**](https://github.com/IndelibleVivi/lintel-cc) — local Claude environment controls, work preservation, and change records for macOS and CLI. A development candidate, not a finished release.
+- [**Lintel**](https://github.com/IndelibleVivi/lintel-cc) — pack up your Claude Code settings and sessions for a move. [Download the preview ↗](https://github.com/IndelibleVivi/lintel-cc/releases/tag/v0.2.0)
 - [**Espalier**](https://github.com/IndelibleVivi/espalier) — local coordination for long-running human–agent projects: goals, decisions, evidence, and handoffs. Developer preview.
 - [**Frontend Craft**](https://github.com/IndelibleVivi/frontend-craft) — a Codex skill for making and refining interfaces.
 

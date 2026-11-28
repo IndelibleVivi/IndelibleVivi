@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" fill="none" role="img" aria-labelledby="title desc" lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="230" viewBox="85 -36 364 322" fill="none" role="img" aria-labelledby="title desc" lang="en">
 <title id="title">A cloud bookmark floating above an open fieldbook</title>
 <desc id="desc">A sleepy cloud marks the pages of CF Fieldbook, an independent guide to Cloudflare services and practice.</desc>
 <defs><path id="spark" d="M-3-12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z"/></defs>
-<rect width="520" height="230" rx="8" fill="#F1F7FB"/>
-<path d="M19 38V19H38M482 211H501V192" stroke="#9DBDCF" stroke-width="1.2"/>
+<rect x="85" y="-36" width="364" height="322" rx="8" fill="#F1F7FB"/>
+<path d="M101 -2V-20H119M415 270H433V252" stroke="#9DBDCF" stroke-width="1.2"/>
 
 <g id="fieldbook" stroke="#527D9B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
 <path d="M141 161L262 190L382 155L263 127Z" fill="#EDE9F5"/>

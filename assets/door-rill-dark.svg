@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" fill="none" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">A droplet at the junction</title>
+  <desc id="desc">Two little channels meet on a blue drafting tile. A glass bead hangs over the junction and another rolls down the track.</desc>
+  <defs>
+    <path id="tracks" d="M149 119 193 97 260 130 322 99 M221 54 286 86 260 99 260 130 M260 130 328 164 372 142"/>
+  </defs>
+  <rect width="520" height="230" rx="8" fill="#11202D"/>
+  <path d="M19 38V19H38M482 211H501V192" stroke="#547991" stroke-width="1.2"/>
+  <g id="drafting-tile" stroke-linejoin="round">
+    <path d="M109 122 264 45 412 119V130L257 207 109 134Z" fill="#284A62" stroke="#A1C6DE" stroke-width="2.2"/>
+    <path d="M109 122 264 45 412 119 257 196Z" fill="#172B3C" stroke="#A1C6DE" stroke-width="2.2"/>
+    <path d="m147 103 148 74m-111-93 148 74m-110-93 148 74m-221 3 155-77m-118 95 155-77m-118 96 155-77M257 196v11" stroke="#547991" opacity=".65"/>
+  </g>
+  <g id="channels" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#tracks" transform="translate(0 3)" stroke="#547991" stroke-width="10"/>
+    <use href="#tracks" stroke="#A1C6DE" stroke-width="10"/>
+    <use href="#tracks" stroke="#284A62" stroke-width="6"/>
+    <path d="m248 130 12-6 12 6-12 6Z" fill="#343449" stroke="#A1C6DE" stroke-width="2"/>
+    <circle cx="307" cy="148" r="7.5" fill="#72B3D5" stroke="#A1C6DE" stroke-width="2"/>
+    <path d="M304 146q0-2 3-3" stroke="#DDEEF8" stroke-width="2"/>
+  </g>
+  <g id="falling-drop" stroke="#A1C6DE" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M260 28c-3 14-17 24-17 36 0 10 8 17 17 17s17-7 17-17c0-12-13-23-17-36Z" fill="#72B3D5" stroke-width="2.6"/>
+    <path d="M250 64q0 8 7 10" stroke="#DDEEF8" stroke-width="3"/>
+    <path d="M260 87v6m0 7v3m0 6v3" stroke-width="1.7"/>
+    <path d="M224 41h10m-5-5v10m63-4h8m-4-4v8" stroke="#547991" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" fill="none" role="img" aria-labelledby="title desc" lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="230" viewBox="86 -32 364 322" fill="none" role="img" aria-labelledby="title desc" lang="en">
 <title id="title">A lamplit little home for servers, watched over by a cat</title>
 <desc id="desc">Two small servers rest under a roof and a reading lamp, with a cat watching their connecting thread.</desc>
 <defs><path id="spark" d="M-3-12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z"/></defs>
-<rect width="520" height="230" rx="8" fill="#11202D"/>
-<path d="M19 38V19H38M482 211H501V192" stroke="#547991" stroke-width="1.2"/>
+<rect x="86" y="-32" width="364" height="322" rx="8" fill="#11202D"/>
+<path d="M102 2V-16H120M416 274H434V256" stroke="#547991" stroke-width="1.2"/>
 
 <g id="little-lamplight" stroke="#A1C6DE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
 <path d="M337 185V88Q337 54 306 54H286M281 49H292V60H281Z"/>
